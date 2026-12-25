@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Smart Agriculture Data Visualization</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- Box Plot Plugin -->
+    <script src="https://cdn.jsdelivr.net/npm/@sgratzl/chartjs-chart-boxplot"></script>
+
+    <!-- Heatmap Plugin -->
+    <script src="https://cdn.jsdelivr.net/npm/chartjs-chart-matrix"></script>
+
+    <!-- Leaflet Map -->
+    <link rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+</head>
+
+<body>
+
+<header>
+    <h1>🌱 Smart Agriculture Management</h1>
+    <p>Data Visualization Dashboard</p>
+</header>
+
+<div class="container">
+
+    <h2>📊 Agriculture Data Visualizations</h2>
+
+    <div class="dashboard">
+
+        <div class="chart-card">
+            <h3>1. Scatter Plot - Temperature vs Yield</h3>
+            <canvas id="scatterChart"></canvas>
+        </div>
+
+        <div class="chart-card">
+            <h3>2. Bar Chart - Crop Production</h3>
+            <canvas id="barChart"></canvas>
+        </div>
+
+        <div class="chart-card">
+            <h3>3. Box Plot - Temperature Distribution</h3>
+            <canvas id="boxChart"></canvas>
+        </div>
+
+        <div class="chart-card">
+            <h3>4. Histogram - Soil Moisture</h3>
+            <canvas id="histogramChart"></canvas>
+        </div>
+
+        <div class="chart-card">
+            <h3>5. Heatmap - Field Moisture</h3>
+            <canvas id="heatmapChart"></canvas>
+        </div>
+
+        <div class="chart-card">
+            <h3>6. Line Chart - Weekly Rainfall</h3>
+            <canvas id="lineChart"></canvas>
+        </div>
+
+        <div class="chart-card">
+            <h3>7. Map - Agriculture Locations</h3>
+            <div id="farmMap"></div>
+        </div>
+
+        <div class="chart-card">
+            <h3>8. Pie Chart - Crop Distribution</h3>
+            <canvas id="pieChart"></canvas>
+        </div>
+
+    </div>
+</div>
+
+<footer>
+    Smart Agriculture Management System © 2026
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+
